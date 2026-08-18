@@ -1,0 +1,2005 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>1000 Flashcards para Concursos Públicos</title>
+
+    <meta
+        name="description"
+        content="1000 flashcards para concursos públicos. Português, Matemática e Raciocínio Lógico, Informática, Direito Administrativo e Direito Constitucional."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+
+        /* =========================================================
+           RESET
+        ========================================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: #0c1422;
+            color: #edf2f7;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        /* =========================================================
+           PALETA
+        ========================================================= */
+
+        :root {
+
+            --bg: #0c1422;
+            --bg-2: #111c2d;
+            --bg-3: #172337;
+
+            --card: #162236;
+            --card-hover: #1a2940;
+
+            --primary: #7180c9;
+            --primary-hover: #6272bd;
+
+            --blue: #70a8c9;
+            --blue-soft: #8bbbd7;
+
+            --green: #77b69a;
+
+            --white: #edf2f7;
+            --text: #d5deea;
+            --muted: #91a0b5;
+            --muted-2: #718096;
+
+            --border: rgba(190, 205, 225, 0.10);
+
+            --shadow:
+                0 18px 45px rgba(0, 0, 0, 0.20);
+
+            --radius: 18px;
+
+            --transition:
+                all 0.28s ease;
+        }
+
+        /* =========================================================
+           HEADER
+        ========================================================= */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            background: rgba(12, 20, 34, 0.90);
+
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-container {
+            width: min(1180px, calc(100% - 40px));
+            margin: auto;
+
+            min-height: 70px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            font-size: 17px;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+        }
+
+        .logo-mark {
+            width: 38px;
+            height: 38px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 11px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #6978bd,
+                    #6da3c4
+                );
+
+            box-shadow:
+                0 8px 22px rgba(105, 120, 189, 0.18);
+        }
+
+        .logo span {
+            color: var(--blue-soft);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+
+            font-size: 13px;
+            font-weight: 600;
+
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--white);
+        }
+
+        .nav-button {
+            padding: 9px 15px;
+
+            border-radius: 9px;
+
+            background: rgba(113, 128, 201, 0.16);
+
+            border: 1px solid
+                rgba(113, 128, 201, 0.25);
+
+            color: #dce2f5 !important;
+        }
+
+        .nav-button:hover {
+            background: rgba(113, 128, 201, 0.24);
+        }
+
+        .hamburger {
+            display: none;
+
+            border: 0;
+            background: transparent;
+
+            color: var(--white);
+
+            font-size: 25px;
+
+            cursor: pointer;
+        }
+
+        .mobile-menu {
+            display: none;
+
+            padding: 15px 20px;
+
+            background: var(--bg-2);
+
+            border-top: 1px solid var(--border);
+        }
+
+        .mobile-menu.active {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .mobile-menu a {
+            color: var(--text);
+
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* =========================================================
+           HERO
+        ========================================================= */
+
+        .hero {
+            position: relative;
+
+            width: min(1180px, calc(100% - 40px));
+            margin: auto;
+
+            padding: 90px 0 75px;
+
+            text-align: center;
+        }
+
+        .hero::before {
+            content: "";
+
+            position: absolute;
+
+            width: 520px;
+            height: 360px;
+
+            top: -100px;
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            background:
+                radial-gradient(
+                    ellipse,
+                    rgba(111, 138, 190, 0.13),
+                    transparent 68%
+                );
+
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+
+            padding: 7px 13px;
+
+            margin-bottom: 22px;
+
+            border-radius: 50px;
+
+            background: rgba(112, 168, 201, 0.08);
+
+            border: 1px solid
+                rgba(112, 168, 201, 0.17);
+
+            color: #9dc6dc;
+
+            font-size: 11px;
+            font-weight: 700;
+
+            letter-spacing: 1.1px;
+        }
+
+        .hero h1 {
+            max-width: 900px;
+            margin: auto;
+
+            font-size: clamp(40px, 6vw, 70px);
+
+            line-height: 1.05;
+
+            letter-spacing: -2.8px;
+
+            font-weight: 800;
+        }
+
+        .hero h1 .highlight {
+            color: #9eb0e4;
+        }
+
+        .hero-description {
+            max-width: 700px;
+            margin: 23px auto 30px;
+
+            color: var(--muted);
+
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+
+            gap: 11px;
+
+            margin-bottom: 42px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            min-width: 185px;
+
+            padding: 12px 18px;
+
+            border-radius: 10px;
+
+            font-size: 13px;
+            font-weight: 700;
+
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background: #6878be;
+
+            color: white;
+
+            box-shadow:
+                0 10px 25px rgba(104, 120, 190, 0.15);
+        }
+
+        .btn-primary:hover {
+            background: #5f70b8;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.035);
+
+            border: 1px solid var(--border);
+
+            color: var(--text);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.065);
+
+            transform: translateY(-2px);
+        }
+
+        /* =========================================================
+           STATS
+        ========================================================= */
+
+        .stats {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 170px);
+
+            justify-content: center;
+
+            gap: 12px;
+        }
+
+        .stat {
+            padding: 16px 12px;
+
+            border: 1px solid var(--border);
+
+            border-radius: 14px;
+
+            background: rgba(22,34,54,0.60);
+        }
+
+        .stat strong {
+            display: block;
+
+            color: #9eb0e4;
+
+            font-size: 23px;
+            font-weight: 800;
+        }
+
+        .stat span {
+            color: var(--muted-2);
+
+            font-size: 11px;
+        }
+
+        /* =========================================================
+           CONTAINER
+        ========================================================= */
+
+        .container {
+            width: min(1180px, calc(100% - 40px));
+            margin: auto;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            margin-bottom: 42px;
+
+            text-align: center;
+        }
+
+        .section-label {
+            margin-bottom: 8px;
+
+            color: #88a9ca;
+
+            font-size: 10px;
+            font-weight: 800;
+
+            letter-spacing: 1.8px;
+
+            text-transform: uppercase;
+        }
+
+        .section-header h2 {
+            margin-bottom: 10px;
+
+            font-size: clamp(27px, 4vw, 38px);
+
+            letter-spacing: -1px;
+        }
+
+        .section-header p {
+            max-width: 650px;
+            margin: auto;
+
+            color: var(--muted);
+
+            font-size: 14px;
+        }
+
+        /* =========================================================
+           PROGRESS
+        ========================================================= */
+
+        .progress-area {
+            width: min(900px, calc(100% - 40px));
+            margin: auto;
+        }
+
+        .progress-box {
+            padding: 20px;
+
+            border-radius: var(--radius);
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(100, 119, 181, 0.10),
+                    rgba(100, 155, 184, 0.06)
+                );
+
+            border: 1px solid var(--border);
+        }
+
+        .progress-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            margin-bottom: 11px;
+        }
+
+        .progress-top strong {
+            font-size: 13px;
+        }
+
+        .progress-top span {
+            color: #9eb0e4;
+
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .progress-bar {
+            height: 9px;
+
+            overflow: hidden;
+
+            border-radius: 50px;
+
+            background: rgba(255,255,255,0.055);
+        }
+
+        .progress-fill {
+            width: 100%;
+            height: 100%;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #6878be,
+                    #76a7c3
+                );
+
+            border-radius: inherit;
+        }
+
+        .progress-note {
+            margin-top: 9px;
+
+            color: var(--muted-2);
+
+            font-size: 11px;
+        }
+
+        /* =========================================================
+           CARDS
+        ========================================================= */
+
+        .cards-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 18px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+
+            overflow: hidden;
+
+            border: 1px solid var(--border);
+
+            border-radius: var(--radius);
+
+            background: var(--card);
+
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+
+            background: var(--card-hover);
+
+            border-color:
+                rgba(143, 163, 208, 0.20);
+
+            box-shadow: var(--shadow);
+        }
+
+        .card-image {
+            position: relative;
+
+            height: 165px;
+
+            overflow: hidden;
+        }
+
+        .card-image img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            opacity: 0.82;
+
+            filter:
+                saturate(0.72)
+                brightness(0.76);
+
+            transition: var(--transition);
+        }
+
+        .card:hover .card-image img {
+            transform: scale(1.04);
+
+            opacity: 0.9;
+        }
+
+        .card-image::after {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    180deg,
+                    rgba(12,20,34,0.05),
+                    rgba(12,20,34,0.84)
+                );
+        }
+
+        .card-tag {
+            position: absolute;
+
+            top: 13px;
+            right: 13px;
+
+            z-index: 2;
+
+            padding: 5px 9px;
+
+            border-radius: 50px;
+
+            background: rgba(12,20,34,0.72);
+
+            border: 1px solid
+                rgba(255,255,255,0.10);
+
+            color: #a8c2d7;
+
+            font-size: 9px;
+            font-weight: 800;
+
+            letter-spacing: 0.7px;
+        }
+
+        .card-count {
+            position: absolute;
+
+            z-index: 2;
+
+            left: 16px;
+            bottom: 14px;
+
+            color: white;
+
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 7px;
+
+            font-size: 17px;
+
+            letter-spacing: -0.3px;
+        }
+
+        .card-content p {
+            flex: 1;
+
+            margin-bottom: 16px;
+
+            color: var(--muted);
+
+            font-size: 12px;
+
+            line-height: 1.65;
+        }
+
+        .card-info {
+            margin-bottom: 13px;
+
+            color: #8bb6ca;
+
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .card-actions {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 7px;
+        }
+
+        .card-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 10px 7px;
+
+            border-radius: 8px;
+
+            font-size: 11px;
+            font-weight: 700;
+
+            transition: var(--transition);
+        }
+
+        .interactive {
+            background: #6878be;
+
+            color: white;
+        }
+
+        .interactive:hover {
+            background: #5d6fb7;
+        }
+
+        .download {
+            background: rgba(255,255,255,0.035);
+
+            border: 1px solid var(--border);
+
+            color: var(--text);
+        }
+
+        .download:hover {
+            background: rgba(255,255,255,0.075);
+        }
+
+        /* =========================================================
+           COMO FUNCIONA
+        ========================================================= */
+
+        .how-section {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+
+            background: rgba(17,28,45,0.52);
+        }
+
+        .steps {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 18px;
+        }
+
+        .step {
+            padding: 25px;
+
+            border-radius: var(--radius);
+
+            border: 1px solid var(--border);
+
+            background: rgba(22,34,54,0.65);
+        }
+
+        .step-number {
+            margin-bottom: 9px;
+
+            color: rgba(144, 163, 211, 0.25);
+
+            font-size: 32px;
+            font-weight: 800;
+        }
+
+        .step-icon {
+            margin-bottom: 8px;
+
+            font-size: 21px;
+        }
+
+        .step h3 {
+            margin-bottom: 6px;
+
+            font-size: 15px;
+        }
+
+        .step p {
+            color: var(--muted);
+
+            font-size: 12px;
+        }
+
+        /* =========================================================
+           BENEFITS
+        ========================================================= */
+
+        .benefits {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 12px;
+        }
+
+        .benefit {
+            display: flex;
+            gap: 13px;
+
+            padding: 18px;
+
+            border-radius: 14px;
+
+            border: 1px solid var(--border);
+
+            background: rgba(22,34,54,0.60);
+        }
+
+        .benefit-icon {
+            flex-shrink: 0;
+
+            width: 40px;
+            height: 40px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 10px;
+
+            background: rgba(112,168,201,0.08);
+
+            font-size: 18px;
+        }
+
+        .benefit h3 {
+            margin-bottom: 3px;
+
+            font-size: 13px;
+        }
+
+        .benefit p {
+            color: var(--muted);
+
+            font-size: 11px;
+        }
+
+        /* =========================================================
+           CTA
+        ========================================================= */
+
+        .cta {
+            position: relative;
+
+            overflow: hidden;
+
+            padding: 55px 30px;
+
+            text-align: center;
+
+            border-radius: var(--radius);
+
+            border: 1px solid
+                rgba(122, 143, 198, 0.18);
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(104,120,190,0.13),
+                    rgba(111,165,191,0.07)
+                );
+        }
+
+        .cta h2 {
+            margin-bottom: 10px;
+
+            font-size: clamp(25px, 4vw, 35px);
+
+            letter-spacing: -1px;
+        }
+
+        .cta p {
+            max-width: 630px;
+            margin: auto auto 22px;
+
+            color: var(--muted);
+
+            font-size: 13px;
+        }
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        footer {
+            border-top: 1px solid var(--border);
+
+            background: #09111d;
+        }
+
+        .footer {
+            width: min(1180px, calc(100% - 40px));
+            margin: auto;
+
+            padding: 45px 0 22px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+
+            gap: 40px;
+
+            padding-bottom: 30px;
+        }
+
+        .footer-brand {
+            max-width: 400px;
+        }
+
+        .footer-brand h2 {
+            margin-bottom: 7px;
+
+            font-size: 16px;
+        }
+
+        .footer-brand p {
+            color: var(--muted-2);
+
+            font-size: 11px;
+        }
+
+        .footer-subjects {
+            max-width: 500px;
+
+            color: var(--muted-2);
+
+            font-size: 11px;
+            line-height: 1.9;
+
+            text-align: right;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+
+            gap: 20px;
+
+            padding-top: 18px;
+
+            border-top: 1px solid var(--border);
+
+            color: #617085;
+
+            font-size: 10px;
+        }
+
+        /* =========================================================
+           RESPONSIVE
+        ========================================================= */
+
+        @media (max-width: 950px) {
+
+            .cards-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+        @media (max-width: 780px) {
+
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .hero {
+                padding-top: 65px;
+            }
+
+            .steps {
+                grid-template-columns: 1fr;
+            }
+
+            .benefits {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-top {
+                flex-direction: column;
+            }
+
+            .footer-subjects {
+                text-align: left;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+
+                max-width: 230px;
+                margin: auto;
+            }
+
+            .stat {
+                width: 100%;
+            }
+
+            .hero h1 {
+                letter-spacing: -1.7px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .card-image {
+                height: 190px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         HEADER
+    ========================================================= -->
+
+    <header>
+
+        <div class="nav-container">
+
+            <a href="#" class="logo">
+
+                <div class="logo-mark">
+                    🎯
+                </div>
+
+                Concursos
+                <span>FlashCards</span>
+
+            </a>
+
+
+            <nav>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="#materias">
+                            Matérias
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#como-funciona">
+                            Como funciona
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#beneficios">
+                            Benefícios
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#materias"
+                            class="nav-button"
+                        >
+                            Começar a estudar
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <button
+                class="hamburger"
+                onclick="toggleMenu()"
+                aria-label="Abrir menu"
+            >
+                ☰
+            </button>
+
+        </div>
+
+
+        <div
+            class="mobile-menu"
+            id="mobileMenu"
+        >
+
+            <a href="#materias">
+                Matérias
+            </a>
+
+            <a href="#como-funciona">
+                Como funciona
+            </a>
+
+            <a href="#beneficios">
+                Benefícios
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================================
+         HERO
+    ========================================================= -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    ✦ REVISÃO INTELIGENTE PARA CONCURSOS
+                </div>
+
+
+                <h1>
+
+                    <span class="highlight">
+                        1000 Flashcards
+                    </span>
+
+                    para sua aprovação
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Revise os principais conteúdos para concursos
+                    públicos de forma rápida, objetiva e organizada.
+                    Estude no seu ritmo e transforme a revisão em
+                    parte da sua rotina.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#materias"
+                        class="btn btn-primary"
+                    >
+                        Começar a estudar →
+                    </a>
+
+                    <a
+                        href="#como-funciona"
+                        class="btn btn-secondary"
+                    >
+                        Conhecer o método
+                    </a>
+
+                </div>
+
+
+                <div class="stats">
+
+                    <div class="stat">
+
+                        <strong>1000</strong>
+
+                        <span>
+                            Flashcards
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <strong>5</strong>
+
+                        <span>
+                            Matérias
+                        </span>
+
+                    </div>
+
+
+                    <div class="stat">
+
+                        <strong>200</strong>
+
+                        <span>
+                            Por matéria
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRESS
+        ====================================================== -->
+
+        <div class="progress-area">
+
+            <div class="progress-box">
+
+                <div class="progress-top">
+
+                    <strong>
+                        📚 Biblioteca completa
+                    </strong>
+
+                    <span>
+                        1000 / 1000 flashcards
+                    </span>
+
+                </div>
+
+
+                <div class="progress-bar">
+
+                    <div class="progress-fill"></div>
+
+                </div>
+
+
+                <div class="progress-note">
+
+                    5 matérias com 200 flashcards cada.
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================================
+             MATÉRIAS
+        ====================================================== -->
+
+        <section
+            class="section"
+            id="materias"
+        >
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <div class="section-label">
+                        Biblioteca
+                    </div>
+
+                    <h2>
+                        Escolha uma matéria
+                    </h2>
+
+                    <p>
+                        Estude de forma interativa ou baixe o PDF
+                        para revisar quando quiser.
+                    </p>
+
+                </div>
+
+
+                <div class="cards-grid">
+
+
+                    <!-- PORTUGUÊS -->
+
+                    <article class="card">
+
+                        <div class="card-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=900&q=80"
+                                alt="Português para concursos"
+                                loading="lazy"
+                            >
+
+                            <span class="card-tag">
+                                LÍNGUA PORTUGUESA
+                            </span>
+
+                            <span class="card-count">
+                                ✦ 200 Flashcards
+                            </span>
+
+                        </div>
+
+
+                        <div class="card-content">
+
+                            <h3>
+                                Português
+                            </h3>
+
+                            <p>
+                                Flashcards para revisão de Língua
+                                Portuguesa voltada para concursos
+                                públicos.
+                            </p>
+
+                            <div class="card-info">
+                                ✓ 200 flashcards
+                            </div>
+
+                            <div class="card-actions">
+
+                                <a
+                                    href="https://gamma.app/docs/Portugues-Concurso-200-Flashcardspdf-jlrwqai0f083mb0"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn interactive"
+                                >
+                                    ▶ Interativo
+                                </a>
+
+                                <a
+                                    href="https://www.pdffiller.com/s/tCfG40aM3"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn download"
+                                >
+                                    ↓ PDF
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- MATEMÁTICA -->
+
+                    <article class="card">
+
+                        <div class="card-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=900&q=80"
+                                alt="Matemática e Raciocínio Lógico"
+                                loading="lazy"
+                            >
+
+                            <span class="card-tag">
+                                EXATAS
+                            </span>
+
+                            <span class="card-count">
+                                ✦ 200 Flashcards
+                            </span>
+
+                        </div>
+
+
+                        <div class="card-content">
+
+                            <h3>
+                                Matemática e Raciocínio Lógico
+                            </h3>
+
+                            <p>
+                                Revise matemática e raciocínio lógico
+                                de forma objetiva para sua preparação.
+                            </p>
+
+                            <div class="card-info">
+                                ✓ 200 flashcards
+                            </div>
+
+                            <div class="card-actions">
+
+                                <a
+                                    href="https://gamma.app/docs/200-Flashcards-Matematica-Raciocinio-Logico-Concursospdf-n8rjzcn6cdmsyki"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn interactive"
+                                >
+                                    ▶ Interativo
+                                </a>
+
+                                <a
+                                    href="https://www.pdffiller.com/s/c7UxFmrE"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn download"
+                                >
+                                    ↓ PDF
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- INFORMÁTICA -->
+
+                    <article class="card">
+
+                        <div class="card-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                                alt="Informática para concursos"
+                                loading="lazy"
+                            >
+
+                            <span class="card-tag">
+                                TECNOLOGIA
+                            </span>
+
+                            <span class="card-count">
+                                ✦ 200 Flashcards
+                            </span>
+
+                        </div>
+
+
+                        <div class="card-content">
+
+                            <h3>
+                                Informática
+                            </h3>
+
+                            <p>
+                                Reforce seus conhecimentos de
+                                informática através de revisão rápida
+                                e prática.
+                            </p>
+
+                            <div class="card-info">
+                                ✓ 200 flashcards
+                            </div>
+
+                            <div class="card-actions">
+
+                                <a
+                                    href="https://gamma.app/docs/flashcards-informaticapdf-hrpqzyq3kv39cax"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn interactive"
+                                >
+                                    ▶ Interativo
+                                </a>
+
+                                <a
+                                    href="https://www.pdffiller.com/s/3DW8KbWgK"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn download"
+                                >
+                                    ↓ PDF
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- DIREITO ADMINISTRATIVO -->
+
+                    <article class="card">
+
+                        <div class="card-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80"
+                                alt="Direito Administrativo"
+                                loading="lazy"
+                            >
+
+                            <span class="card-tag">
+                                DIREITO
+                            </span>
+
+                            <span class="card-count">
+                                ✦ 200 Flashcards
+                            </span>
+
+                        </div>
+
+
+                        <div class="card-content">
+
+                            <h3>
+                                Direito Administrativo
+                            </h3>
+
+                            <p>
+                                Revise conceitos fundamentais de
+                                Direito Administrativo para concursos.
+                            </p>
+
+                            <div class="card-info">
+                                ✓ 200 flashcards
+                            </div>
+
+                            <div class="card-actions">
+
+                                <a
+                                    href="https://gamma.app/docs/flashcards-direito-administrativopptx-cp00172dmrcuq3k"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn interactive"
+                                >
+                                    ▶ Interativo
+                                </a>
+
+                                <a
+                                    href="https://www.pdffiller.com/s/TwEtlv6S"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn download"
+                                >
+                                    ↓ PDF
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- DIREITO CONSTITUCIONAL -->
+
+                    <article class="card">
+
+                        <div class="card-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&w=900&q=80"
+                                alt="Direito Constitucional"
+                                loading="lazy"
+                            >
+
+                            <span class="card-tag">
+                                DIREITO
+                            </span>
+
+                            <span class="card-count">
+                                ✦ 200 Flashcards
+                            </span>
+
+                        </div>
+
+
+                        <div class="card-content">
+
+                            <h3>
+                                Direito Constitucional
+                            </h3>
+
+                            <p>
+                                Estude os principais conteúdos de
+                                Direito Constitucional através de
+                                flashcards objetivos.
+                            </p>
+
+                            <div class="card-info">
+                                ✓ 200 flashcards
+                            </div>
+
+                            <div class="card-actions">
+
+                                <a
+                                    href="https://gamma.app/docs/200-Flashcards-Direito-Constitucionalpptx-nw6t1gilssx97ro"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn interactive"
+                                >
+                                    ▶ Interativo
+                                </a>
+
+                                <a
+                                    href="https://www.pdffiller.com/s/MofYNjZ3"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="card-btn download"
+                                >
+                                    ↓ PDF
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             COMO FUNCIONA
+        ====================================================== -->
+
+        <section
+            class="how-section"
+            id="como-funciona"
+        >
+
+            <div class="container section">
+
+                <div class="section-header">
+
+                    <div class="section-label">
+                        Método
+                    </div>
+
+                    <h2>
+                        Uma revisão simples e objetiva
+                    </h2>
+
+                    <p>
+                        Use os flashcards para testar sua memória,
+                        identificar pontos fracos e revisar novamente.
+                    </p>
+
+                </div>
+
+
+                <div class="steps">
+
+
+                    <div class="step">
+
+                        <div class="step-number">
+                            01
+                        </div>
+
+                        <div class="step-icon">
+                            📖
+                        </div>
+
+                        <h3>
+                            Escolha a matéria
+                        </h3>
+
+                        <p>
+                            Entre na disciplina que você deseja
+                            revisar e escolha o material.
+                        </p>
+
+                    </div>
+
+
+                    <div class="step">
+
+                        <div class="step-number">
+                            02
+                        </div>
+
+                        <div class="step-icon">
+                            🧠
+                        </div>
+
+                        <h3>
+                            Teste sua memória
+                        </h3>
+
+                        <p>
+                            Tente responder mentalmente antes de
+                            consultar a resposta.
+                        </p>
+
+                    </div>
+
+
+                    <div class="step">
+
+                        <div class="step-number">
+                            03
+                        </div>
+
+                        <div class="step-icon">
+                            🔄
+                        </div>
+
+                        <h3>
+                            Repita a revisão
+                        </h3>
+
+                        <p>
+                            Volte aos flashcards com frequência para
+                            fortalecer sua preparação.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             BENEFÍCIOS
+        ====================================================== -->
+
+        <section
+            class="section"
+            id="beneficios"
+        >
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <div class="section-label">
+                        Vantagens
+                    </div>
+
+                    <h2>
+                        Feito para sua rotina de estudos
+                    </h2>
+
+                    <p>
+                        Uma ferramenta complementar para deixar sua
+                        revisão mais prática.
+                    </p>
+
+                </div>
+
+
+                <div class="benefits">
+
+
+                    <div class="benefit">
+
+                        <div class="benefit-icon">
+                            ⚡
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Revisão rápida
+                            </h3>
+
+                            <p>
+                                Aproveite pequenos intervalos do dia
+                                para revisar conteúdos importantes.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="benefit">
+
+                        <div class="benefit-icon">
+                            🧠
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Memória ativa
+                            </h3>
+
+                            <p>
+                                Tente recuperar a informação antes
+                                de olhar a resposta.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="benefit">
+
+                        <div class="benefit-icon">
+                            📱
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Interativo ou PDF
+                            </h3>
+
+                            <p>
+                                Escolha entre estudar online ou
+                                utilizar o material em PDF.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="benefit">
+
+                        <div class="benefit-icon">
+                            🎯
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                1000 questões de revisão
+                            </h3>
+
+                            <p>
+                                Cinco matérias com 200 flashcards
+                                cada para complementar seus estudos.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             CTA
+        ====================================================== -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="cta">
+
+                    <h2>
+                        Comece sua revisão hoje
+                    </h2>
+
+                    <p>
+                        Escolha uma das cinco matérias e dê o
+                        próximo passo na sua preparação para concursos.
+                    </p>
+
+                    <a
+                        href="#materias"
+                        class="btn btn-primary"
+                    >
+                        Ver os 1000 flashcards →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================= -->
+
+    <footer>
+
+        <div class="footer">
+
+            <div class="footer-top">
+
+                <div class="footer-brand">
+
+                    <h2>
+                        🎯 Concursos FlashCards
+                    </h2>
+
+                    <p>
+                        1000 flashcards para ajudar na sua rotina
+                        de revisão para concursos públicos.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-subjects">
+
+                    Português • Matemática e Raciocínio Lógico •
+                    Informática • Direito Administrativo •
+                    Direito Constitucional
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <span>
+                    © 2026 Concursos FlashCards
+                </span>
+
+                <span>
+                    Estude • Revise • Persista
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================= -->
+
+    <script>
+
+        function toggleMenu() {
+
+            const menu =
+                document.getElementById("mobileMenu");
+
+            menu.classList.toggle("active");
+
+        }
+
+
+        document
+            .querySelectorAll(".mobile-menu a")
+            .forEach(function(link) {
+
+                link.addEventListener(
+                    "click",
+                    function() {
+
+                        document
+                            .getElementById("mobileMenu")
+                            .classList.remove("active");
+
+                    }
+                );
+
+            });
+
+    </script>
+
+</body>
+</html>
